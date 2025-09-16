@@ -75,7 +75,7 @@ class _BookingsScreenState extends State<BookingsScreen>
       'service': 'Refrigerator Repair',
       'icon': Icons.kitchen,
       'distance': '2.6 m',
-      'time': '7:15 PM',
+      'time': '7:30 PM',
       'status': 'pending'
     },
     {
